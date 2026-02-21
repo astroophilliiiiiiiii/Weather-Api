@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather API</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 flex h-lvh justify-center items-center">
+    <div id class="bg-zinc-900 text-white w-[300px] min-h-[150px] rounded-md shadow-md p-2">
+<!-- ---------------------------------------------------------------------------------------------- -->
+        <h1 class="font-bold block text-xl text-center m-3.5">Weather App</h1>
+        <div class= "flex gap-3 ">
+            <input  id="cityinput" type="text" placeholder="Enter city name"  class="p-2 rounded-md text-white bg-zinc-800 h-[50px]">
+            <button id ="getweatherbtn" class="bg-violet-900 h-[50px] text-center rounded-md whitespace-nowrap p-1 pb-2">Get <br> Weather</button>
+        </div>
+<!-------------------------------------------------------------------------------------------------------- -->
+        <div id="weather-info" class="hidden">
+        <h2  id="cityname" class="text-2xl font-bold text-center"></h2>
+        <p   id="temperature" class="text-center"></p>
+        <p   id="description" class="text-center"></p>
+        </div>
+        <p id="error-message" class="hidden mt-3">City not found plz try again later</p>
+<!----------------------------------------------------------------------------------------------------------- -->
+    </div>  
+    <script src="weatherapi.js"></script>
+</body>
+</html>
+
+
